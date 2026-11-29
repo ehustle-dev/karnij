@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services | karnij</title>
+    <meta
+      name="description"
+      content="karnij DJ services - consultations and clear quotes for weddings, functions and events across Sydney and NSW. Call 0400 699 338."
+    />
+    <link rel="icon" href="./images/logo.png" type="image/png" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="./" aria-label="karnij home">
+          <img class="brand-logo" src="./images/logo-transparent.png" alt="karnij" width="240" height="80" />
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="./">Home</a>
+          <a href="./services.html" aria-current="page">Services</a>
+          <a href="./contact.html">Contact Us</a>
+        </nav>
+        <a class="header-phone" href="tel:+61400699338">0400 699 338</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Services</p>
+          <h1>Consult. Quote. Play.</h1>
+          <p>
+            Clear next steps for your event - consultations and fixed upfront quotes, then a bold DJ set when the night
+            starts.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-tight">
+        <div class="container split">
+          <div class="service-list reveal">
+            <article class="service-item">
+              <span class="service-num">01</span>
+              <div>
+                <h3>Consultations</h3>
+                <p>Walk through date, venue, guest mix and music direction so the brief is locked before you book.</p>
+              </div>
+            </article>
+            <article class="service-item">
+              <span class="service-num">02</span>
+              <div>
+                <h3>Quotes</h3>
+                <p>Fixed or upfront pricing with a clear scope - no guesswork on what you are paying for.</p>
+              </div>
+            </article>
+            <article class="service-item">
+              <span class="service-num">03</span>
+              <div>
+                <h3>Weddings &amp; functions</h3>
+                <p>Reception energy, dance-floor timing and a professional setup that fits the room.</p>
+              </div>
+            </article>
+            <article class="service-item">
+              <span class="service-num">04</span>
+              <div>
+                <h3>Statewide travel</h3>
+                <p>Sydney based with travel across NSW when your event is outside the metro.</p>
+              </div>
+            </article>
+          </div>
+          <div class="media-frame reveal">
+            <img
+              src="./images/function-room.jpg"
+              alt="Professional DJ setup in a function room"
+              width="1536"
+              height="1024"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split">
+          <div class="media-frame reveal">
+            <img src="./images/turntable.jpg" alt="DJ turntable and mixer" width="1536" height="1024" loading="lazy" />
+          </div>
+          <div class="reveal">
+            <p class="eyebrow">How it works</p>
+            <h2 class="section-title">Simple path to a booked night.</h2>
+            <p class="section-lead">
+              Request a quote, talk through the brief, then lock the date. Available 24/7 including last-minute needs.
+            </p>
+            <div class="feature-grid">
+              <article class="feature">
+                <h3>1. Quote</h3>
+                <p>Send the form or call with event details.</p>
+              </article>
+              <article class="feature">
+                <h3>2. Consult</h3>
+                <p>Align on music, timing and room setup.</p>
+              </article>
+              <article class="feature">
+                <h3>3. Confirm</h3>
+                <p>Upfront pricing and a clear booking.</p>
+              </article>
+              <article class="feature">
+                <h3>4. Play</h3>
+                <p>Strong sound and a floor that stays moving.</p>
+              </article>
+            </div>
+            <div class="btn-group" style="margin-top: 1.5rem">
+              <a class="btn btn-primary" href="./contact.html">Request a quote</a>
+              <a class="btn btn-outline" href="tel:+61400699338">Call 0400 699 338</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <img class="footer-logo" src="./images/logo-transparent.png" alt="karnij" width="240" height="80" />
+          <p>Sydney DJ for consultations, quotes and event sets - statewide travel across NSW.</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <div class="footer-links">
+            <a href="./">Home</a>
+            <a href="./services.html">Services</a>
+            <a href="./contact.html">Contact Us</a>
+          </div>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <div class="footer-contact">
+            <a href="tel:+61400699338">0400 699 338</a>
+            <a href="mailto:johnkarnij@gmail.com">johnkarnij@gmail.com</a>
+            <span>24/7 including emergencies</span>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span data-year></span> karnij</span>
+        <span>Sydney · NSW</span>
+      </div>
+    </footer>
+
+    <script type="module" src="./src/main.js"></script>
+    <script>
+      document.querySelectorAll("[data-year]").forEach((el) => {
+        el.textContent = new Date().getFullYear();
+      });
+    </script>
+  </body>
+</html>
