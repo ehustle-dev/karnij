@@ -1266,7 +1266,7 @@ body.nav-lock { overflow: hidden; }
 .privacy-col { max-width: 65ch; }
 .privacy-col h2 { margin-bottom: 0.7rem; font-size: var(--t-h3); }
 .plain-rule { border: 0; border-top: 1px solid #e2e2e2; margin: 1.75rem 0; height: 0; }
-.privacy-col a { color: var(--blue); }
+.privacy-col a:not(.btn) { color: var(--blue); }
 .ready .privacy-col { padding-top: 0; }
 strong { font-weight: 800; }
 .groove-rule + section { margin-top: 2.25rem; }
