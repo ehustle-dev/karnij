@@ -368,7 +368,9 @@ h3, .h3 {
   .logo-mark { display: block; height: 34px; width: 34px; }
   .header-phone { font-size: 0.84rem; }
   .header-actions { gap: 0.35rem; }
-  a.btn.header-quote { padding: 0.45rem 0.6rem; min-height: 40px; }
+}
+@media (max-width: 420px) {
+  a.btn.header-quote { display: none; }
 }
 
 body.nav-lock { overflow: hidden; }
@@ -478,7 +480,7 @@ body.nav-lock { overflow: hidden; }
   align-items: center;
   gap: clamp(1.25rem, 3vw, 3rem);
   min-height: clamp(26rem, 64vh, 34rem);
-  padding: calc(var(--header-h) + 0.85rem) var(--gutter) 0.85rem;
+  padding: calc(var(--header-h) + 1.75rem) var(--gutter) 1.25rem;
   color: var(--white);
   background-color: var(--night);
   background-image: none;
@@ -554,6 +556,8 @@ body.nav-lock { overflow: hidden; }
 
 @media (max-width: 1180px) {
   .hero--quote { grid-template-columns: 1fr; align-items: start; }
+  .hero--quote .groove-corner { display: none; }
+  .hero--quote .quote-form { padding: 0.75rem 0 0; }
   .quote-form--both .flip-inner { grid-template-columns: 1fr 1fr; }
   .hero--quote::before {
     top: 26rem;
@@ -582,9 +586,10 @@ body.nav-lock { overflow: hidden; }
 
 /* Flip form */
 
-.quote-form { position: relative; padding: 1.75rem 1rem 1.75rem 1.75rem; }
-@media (max-width: 1100px) and (min-width: 901px) {
-  .quote-form { padding: 1.15rem 0.35rem 1.15rem 0.65rem; }
+.quote-form { position: relative; padding: 4.75rem; }
+@media (max-width: 1180px) {
+  .groove-corner { display: none; }
+  .quote-form { padding: 0.75rem 0 0; }
 }
 @media (max-width: 900px) {
   .quote-form { padding: 0.85rem 0 0; }
@@ -649,7 +654,7 @@ body.nav-lock { overflow: hidden; }
 }
 .side-dots i.is-on { background: var(--blue); border-color: var(--blue); }
 
-.side h2 { font-size: var(--t-h3); }
+.side h2 { font-size: var(--t-h3); margin-bottom: 12px; }
 .side-intro {
   margin: 0.35rem 0 0.9rem;
   color: var(--ink-2);
@@ -752,6 +757,31 @@ body.nav-lock { overflow: hidden; }
 .js .side {
   grid-area: 1 / 1;
   backface-visibility: hidden;
+}
+.js .quote-form:not(.quote-form--both) .flip-inner {
+  display: block;
+  position: relative;
+}
+.js .quote-form:not(.quote-form--both) .side {
+  grid-area: auto;
+}
+.js .quote-form:not(.quote-form--both) .side-b {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+.js .quote-form:not(.quote-form--both) .flip.is-flipped .side-a {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+.js .quote-form:not(.quote-form--both) .flip.is-flipped .side-b {
+  position: relative;
+  top: auto;
+  left: auto;
+  width: auto;
 }
 .js .side-b { transform: rotateY(180deg); }
 .js .quote-form:not(.quote-form--both) .side-b { pointer-events: none; }
@@ -1247,7 +1277,11 @@ strong { font-weight: 800; }
   letter-spacing: 0.01em;
 }
 
+.stay { hyphens: manual; white-space: nowrap; }
 .rather .phone-xl { margin-top: 0.8rem; }
+@media (max-width: 390px) {
+  .rather { padding-top: 64px; }
+}
 .rather .email-line {
   margin-top: 0.35rem;
   font-weight: 800;
