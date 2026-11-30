@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none"
+     stroke="currentColor" stroke-width="9.913" stroke-linecap="round" aria-hidden="true">
+  <!-- karnij grooves: four arcs traced from karnij-logo.png (two upper-left, two lower-right).
+       The logo has four grooves, not the six in the brand-guide stand-in.
+       Sized for a disc of radius 100 in a 200x200 viewBox (centre 100.0,100.0).
+       Place this on a CSS disc with background-size contain and no (or tiny) inset,
+       not the 8% inset written for the larger stand-in radii. -->
+  <path d="M43.303 91.020 A57.404 57.404 0 0 1 97.997 42.631"/>
+  <path d="M21.456 87.560 A79.523 79.523 0 0 1 97.225 20.526"/>
+  <path d="M156.697 108.980 A57.404 57.404 0 0 1 102.003 157.369"/>
+  <path d="M178.544 112.440 A79.523 79.523 0 0 1 102.775 179.474"/>
+</svg>
