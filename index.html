@@ -46,7 +46,7 @@
 <header class="site-header" data-header>
   <div class="header-bar">
     <a class="wordmark" href="./index.html"><picture class="logo-on-dark"><source type="image/webp" srcset="./images/logo/karnij-logo-reversed-transparent-h80.webp 238w, ./images/logo/karnij-logo-reversed-transparent-h112.webp 333w, ./images/logo/karnij-logo-reversed-transparent-h160.webp 476w, ./images/logo/karnij-logo-reversed-transparent-h256.webp 762w" sizes="148px"><img src="./images/logo/karnij-logo-reversed-transparent-h160.png" srcset="./images/logo/karnij-logo-reversed-transparent-h80.png 238w, ./images/logo/karnij-logo-reversed-transparent-h112.png 333w, ./images/logo/karnij-logo-reversed-transparent-h160.png 476w, ./images/logo/karnij-logo-reversed-transparent-h256.png 762w" sizes="148px" alt="karnij home" width="476" height="160"></picture><picture class="logo-on-light"><source type="image/webp" srcset="./images/logo/karnij-logo-transparent-h80.webp 238w, ./images/logo/karnij-logo-transparent-h112.webp 333w, ./images/logo/karnij-logo-transparent-h160.webp 476w, ./images/logo/karnij-logo-transparent-h256.webp 762w" sizes="148px"><img src="./images/logo/karnij-logo-transparent-h160.png" srcset="./images/logo/karnij-logo-transparent-h80.png 238w, ./images/logo/karnij-logo-transparent-h112.png 333w, ./images/logo/karnij-logo-transparent-h160.png 476w, ./images/logo/karnij-logo-transparent-h256.png 762w" sizes="148px" alt="karnij home" width="476" height="160"></picture><img class="logo-mark" src="./images/logo/karnij-disc-icon.svg" alt="karnij" width="200" height="200"></a>
-    <nav class="nav" id="site-nav" data-nav><ul><li class="nav-home"><a href="./index.html" aria-current="page">Home</a></li><li><a href="./weddings.html">Weddings</a></li><li><a href="./parties.html">Parties</a></li><li><a href="./corporate.html">Corporate</a></li><li><a href="./about.html">About</a></li><li><a href="./questions.html">Questions</a></li><li class="nav-quote"><a class="btn btn-quote" href="./quote.html"><span class="spindle" aria-hidden="true"></span><span class="btn-label">Get a quote</span></a></li></ul></nav>
+    <nav class="nav" id="site-nav" data-nav><ul><li class="nav-home"><a href="./index.html" aria-current="page">Home</a></li><li><a href="./weddings.html">Weddings</a></li><li><a href="./parties.html">Parties</a></li><li><a href="./corporate.html">Corporate</a></li><li><a href="./about.html">About</a></li><li><a href="./questions.html">Questions</a></li><li class="nav-quote"><a class="btn btn-quote" href="./quote.html"><span class="spindle" aria-hidden="true"></span><span class="btn-label">Get a quote</span></a></li></ul><div class="nav-meta"><a href="tel:+61400699338">0400 699 338</a><a href="mailto:johnkarnij@gmail.com">johnkarnij@gmail.com</a><p>Sydney, NSW</p></div></nav>
     <div class="header-actions">
       <a class="header-phone" href="tel:+61400699338" aria-label="Call karnij on 0400 699 338">0400 699 338</a>
       <a class="btn btn-quote header-quote" href="./quote.html"><span class="spindle" aria-hidden="true"></span><span class="btn-label">Get a quote</span></a>
@@ -65,19 +65,16 @@
     <div class="quote-card">
       <div class="groove-corner groove-corner--tl" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="9.913" stroke-linecap="round" aria-hidden="true"><path d="M43.303 91.020 A57.404 57.404 0 0 1 97.997 42.631"/><path d="M21.456 87.560 A79.523 79.523 0 0 1 97.225 20.526"/><path d="M156.697 108.980 A57.404 57.404 0 0 1 102.003 157.369"/><path d="M178.544 112.440 A79.523 79.523 0 0 1 102.775 179.474"/></svg></div>
       <div class="groove-corner groove-corner--br" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="9.913" stroke-linecap="round" aria-hidden="true"><path d="M43.303 91.020 A57.404 57.404 0 0 1 97.997 42.631"/><path d="M21.456 87.560 A79.523 79.523 0 0 1 97.225 20.526"/><path d="M156.697 108.980 A57.404 57.404 0 0 1 102.003 157.369"/><path d="M178.544 112.440 A79.523 79.523 0 0 1 102.775 179.474"/></svg></div>
-      <form name="contact" method="POST" action="./" data-netlify="true" netlify-honeypot="bot-field" novalidate>
-        <input type="hidden" name="form-name" value="contact">
+      <form name="contact" method="post" novalidate>
         <input type="hidden" name="page" value="home">
         <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
         <div class="flip"><div class="flip-inner"><div class="side side-a">
     <p class="side-legend"><span class="side-dots" aria-hidden="true"><i class="is-on"></i><i></i></span> Side A</p>
     <h2>Your night</h2>
-    <p class="side-intro">Five quick details. Best guesses are fine.</p>
     <div class="field"><label for="event_type">Event type</label><select id="event_type" name="event_type" aria-describedby="event_type-error" required><option value="" selected>Choose one</option><option value="Wedding">Wedding</option><option value="Party">Party</option><option value="Corporate">Corporate</option><option value="Something else">Something else</option></select><p class="field-error" id="event_type-error"></p></div>
     <div class="field"><label for="event_date">Date</label><input id="event_date" name="event_date" type="date" aria-describedby="event_date-help event_date-error" required><p class="help" id="event_date-help">Not locked in yet? Pick the closest date and say so on Side B.</p><p class="field-error" id="event_date-error"></p></div>
-    <div class="field"><label for="venue">Venue or suburb</label><input id="venue" name="venue" type="text" aria-describedby="venue-help venue-error" placeholder="e.g. Function room in Chatswood" required><p class="help" id="venue-help">Helps work out travel in the quote.</p><p class="field-error" id="venue-error"></p></div>
-    <div class="field"><label for="guests">Guests</label><input id="guests" name="guests" type="number" aria-describedby="guests-help guests-error" placeholder="e.g. 120" inputmode="numeric" min="1" step="1"><p class="help" id="guests-help">Roughly is fine.</p><p class="field-error" id="guests-error"></p></div>
-    <div class="field"><label for="hours">Hours of music</label><input id="hours" name="hours" type="number" aria-describedby="hours-help hours-error" placeholder="e.g. 5" inputmode="numeric" min="1" step="1"><p class="help" id="hours-help">Roughly is fine.</p><p class="field-error" id="hours-error"></p></div>
+    <div class="field"><label for="venue">Venue or suburb</label><input id="venue" name="venue" type="text" aria-describedby="venue-error" placeholder="Hall, home or suburb" required><p class="field-error" id="venue-error"></p></div>
+    <div class="field-row"><div class="field"><label for="guests">Guests (roughly)</label><input id="guests" name="guests" type="number" aria-describedby="guests-error" placeholder="e.g. 120" inputmode="numeric" min="1" step="1"><p class="field-error" id="guests-error"></p></div><div class="field"><label for="hours">Hours (roughly)</label><input id="hours" name="hours" type="number" aria-describedby="hours-error" placeholder="e.g. 5" inputmode="numeric" min="1" step="1"><p class="field-error" id="hours-error"></p></div></div>
     <p class="form-alert" data-alert hidden>Fill in the event type, date and venue or suburb first.</p>
     <button class="btn btn-flip" type="button" data-flip>Flip to Side B</button>
   </div><div class="side side-b">
@@ -87,7 +84,7 @@
     <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" aria-describedby="name-error" placeholder="Your name" autocomplete="name" required><p class="field-error" id="name-error"></p></div>
     <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" aria-describedby="phone-error" placeholder="04xx xxx xxx" autocomplete="tel" required><p class="field-error" id="phone-error"></p></div>
     <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" aria-describedby="email-error" placeholder="you@example.com" autocomplete="email" required><p class="field-error" id="email-error"></p></div>
-    <div class="field"><label for="message">Anything else</label><textarea id="message" name="message" rows="4" placeholder="Must-plays, timings, the venue's rules, or a question." aria-describedby="message-help message-error"></textarea><p class="help" id="message-help">Optional.</p><p class="field-error" id="message-error"></p></div>
+    <div class="field"><label for="message">Anything else</label><textarea id="message" name="message" rows="3" placeholder="Must-plays, timings, or a question." aria-describedby="message-error"></textarea><p class="field-error" id="message-error"></p></div>
     <button class="btn btn-quote" type="submit" data-submit><span class="spindle" aria-hidden="true"></span><span class="btn-label">Send for a quote</span></button>
     <button class="text-btn text-back" type="button" data-back>Back to Side A</button>
   </div></div></div>
@@ -143,23 +140,19 @@
   <div class="wrap">
     <h2 class="sr-only">What you can count on</h2>
     <p class="count-line">karnij is locally owned, and every quote is fixed up front, so the price you say yes to is the price you pay.</p>
+    <p class="areas-line">DJ hire right across Sydney, from the Northern Beaches to the Shire and out west to Penrith. Further across NSW, send your venue and travel goes into the quote.</p>
   </div>
 </section>
 <figure class="floor">
   <picture><source type="image/webp" srcset="./images/photos/dance-floor-crowd-21x9-768w.webp 768w, ./images/photos/dance-floor-crowd-21x9-1024w.webp 1024w, ./images/photos/dance-floor-crowd-21x9-1536w.webp 1536w" sizes="100vw"><img src="./images/photos/dance-floor-crowd-21x9-1536w.jpg" srcset="./images/photos/dance-floor-crowd-21x9-768w.jpg 768w, ./images/photos/dance-floor-crowd-21x9-1024w.jpg 1024w, ./images/photos/dance-floor-crowd-21x9-1536w.jpg 1536w" sizes="100vw" alt="Crowd dancing with their arms up under blue stage lights" width="1536" height="658" loading="lazy" decoding="async"></picture>
   <figcaption>When the floor fills, nobody's checking the time.</figcaption>
 </figure>
-<section class="band band--white areas">
-  <div class="wrap">
-    <p>DJ hire right across Sydney, from the Northern Beaches to the Shire and out west to Penrith. Further across NSW, send your venue and travel goes into the quote.</p>
-  </div>
-</section>
 <section class="side-close">
-  <div class="wrap side-close-copy">
+  <div class="wrap"><div class="side-close-copy">
     <h2 class="phone-xl"><a href="tel:+61400699338">0400 699 338</a></h2>
     <p>Got a date? Call, or send it through for a fixed quote.</p>
     <a class="btn btn-quote" href="./quote.html"><span class="spindle" aria-hidden="true"></span><span class="btn-label">Get a quote</span></a>
-  </div>
+  </div></div>
   <div class="side-close-disc" aria-hidden="true"><div class="disc disc--plain"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="9.913" stroke-linecap="round" aria-hidden="true"><path d="M43.303 91.020 A57.404 57.404 0 0 1 97.997 42.631"/><path d="M21.456 87.560 A79.523 79.523 0 0 1 97.225 20.526"/><path d="M156.697 108.980 A57.404 57.404 0 0 1 102.003 157.369"/><path d="M178.544 112.440 A79.523 79.523 0 0 1 102.775 179.474"/></svg></div></div>
 </section>
 </main>

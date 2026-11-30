@@ -167,41 +167,12 @@ function validateSideB(form) {
   return ok;
 }
 
-function linkify(text) {
-  return text
-    .replace(
-      "0400 699 338",
-      '<a href="tel:+61400699338">0400 699 338</a>'
-    )
-    .replace(
-      "johnkarnij@gmail.com",
-      '<a href="mailto:johnkarnij@gmail.com">johnkarnij@gmail.com</a>'
-    );
-}
-
-const LABELS = {
-  event_type: "Event type",
-  event_date: "Date",
-  venue: "Venue or suburb",
-  guests: "Guests",
-  hours: "Hours of music",
-  name: "Name",
-  phone: "Phone",
-  email: "Email",
-  message: "Anything else",
-  page: "Page",
-};
-
 document.querySelectorAll("[data-quote-form]").forEach((wrap) => {
   const form = wrap.querySelector("form");
   const flip = wrap.querySelector(".flip");
   const flipBtn = wrap.querySelector("[data-flip]");
   const backBtn = wrap.querySelector("[data-back]");
   const alert = wrap.querySelector("[data-alert]");
-  const status = wrap.querySelector("[data-status]");
-  const submit = wrap.querySelector("[data-submit]");
-  const label = submit ? submit.querySelector(".btn-label") : null;
-  const card = wrap.querySelector(".quote-card");
   const both = wrap.classList.contains("quote-form--both");
 
   if (flipBtn && flip) {
@@ -223,73 +194,17 @@ document.querySelectorAll("[data-quote-form]").forEach((wrap) => {
     });
   }
 
-  form.addEventListener("submit", async (event) => {
-    event.preventDefault();
-    const honeypot = form.elements["bot-field"];
-    if (honeypot && honeypot.value) return;
-
+  form.addEventListener("submit", (event) => {
     const sideAOk = validateSideA(form);
     const sideBOk = validateSideB(form);
     if (alert) alert.hidden = sideAOk;
     if (!sideAOk && flip && !both) flip.classList.remove("is-flipped");
     if (!sideAOk || !sideBOk) {
+      event.preventDefault();
       const first = form.querySelector("[aria-invalid='true']");
       if (first) first.focus();
       return;
     }
-
-    if (label) label.textContent = "Sending...";
-    if (submit) submit.disabled = true;
-
-    const onNetlify = /\.netlify\.app$/.test(location.hostname) || location.hostname.endsWith(".netlify.app");
-
-    if (!onNetlify) {
-      const lines = [];
-      const data = new FormData(form);
-      data.forEach((value, key) => {
-        if (key === "bot-field" || key === "form-name") return;
-        const text = String(value).trim();
-        if (!text) return;
-        lines.push((LABELS[key] || key) + ": " + text);
-      });
-      window.location.href =
-        "mailto:johnkarnij@gmail.com?subject=" +
-        encodeURIComponent("Quote request from the karnij website") +
-        "&body=" +
-        encodeURIComponent(lines.join("\n"));
-      if (status) {
-        status.innerHTML = linkify(
-          "Your email app should open with everything filled in. If it doesn't, call 0400 699 338 or email johnkarnij@gmail.com."
-        );
-      }
-      if (label) label.textContent = "Send for a quote";
-      if (submit) submit.disabled = false;
-      return;
-    }
-
-    try {
-      const body = new URLSearchParams(new FormData(form));
-      const response = await fetch("/", {
-        method: "POST",
-        headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body,
-      });
-      if (!response.ok) throw new Error("Request failed");
-      if (card) card.classList.add("is-sent");
-      if (status) {
-        status.innerHTML = linkify(
-          "Got it. Your night and your details are with karnij, and a fixed quote comes next. Need it sooner? Call 0400 699 338."
-        );
-      }
-      form.reset();
-    } catch {
-      if (status) {
-        status.innerHTML = linkify(
-          "That didn't send. Your details are still here, so try again, or call 0400 699 338 or email johnkarnij@gmail.com."
-        );
-      }
-      if (label) label.textContent = "Send for a quote";
-      if (submit) submit.disabled = false;
-    }
+    if (!form.getAttribute("action")) event.preventDefault();
   });
 });
